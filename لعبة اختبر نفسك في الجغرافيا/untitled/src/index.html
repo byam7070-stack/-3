@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100 سؤال في الجغرافيا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        
+        <div id="main-menu" class="screen active">
+            <h2>لعبة 100 سؤال في الجغرافيا</h2>
+            <button id="start-btn">بدء اللعب</button>
+            <button id="info-btn">معلومات عن اللعبة</button>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <h3 id="question-count"></h3>
+            <h3 id="question">السؤال هنا</h3>
+            <div id="options" class="options-container">
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+            </div>
+            <p id="feedback"></p>
+            <button id="next-btn" class="next-btn" style="display: none;">السؤال التالي</button>
+        </div>
+
+        <div id="info-screen" class="screen">
+            <h2>معلومات عن اللعبة</h2>
+            <p>
+                اختبر معلوماتك الجغرافية مع 100 سؤال متنوع عن عواصم الدول، الأنهار، الجبال، والمواقع الشهيرة. حاول الإجابة على أكبر عدد ممكن من الأسئلة بشكل صحيح.
+            </p>
+            <button id="back-info-btn">العودة إلى القائمة</button>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h2>النتيجة النهائية</h2>
+            <p>
+                لقد أجبت على <span id="correct-answers">0</span> سؤالًا بشكل صحيح من أصل 100.
+            </p>
+            <button id="restart-btn">إعادة اللعب</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
